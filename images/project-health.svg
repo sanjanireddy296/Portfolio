@@ -1,0 +1,12 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="700" fill="#09090B"/>
+  <rect x="120" y="120" width="960" height="460" rx="24" fill="#18181B" stroke="#3F3F46"/>
+  <rect x="220" y="200" width="580" height="300" rx="20" fill="#0F172A"/>
+  <path d="M260 350H340L390 280L450 410L520 320L580 350H740" stroke="#22C55E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="840" y="220" width="150" height="120" rx="14" fill="#27272A"/>
+  <text x="875" y="285" fill="#E4E4E7" font-size="48" font-family="Arial">98</text>
+  <text x="895" y="325" fill="#A1A1AA" font-size="24" font-family="Arial">SpO2</text>
+  <rect x="840" y="360" width="150" height="120" rx="14" fill="#27272A"/>
+  <text x="872" y="425" fill="#E4E4E7" font-size="44" font-family="Arial">72</text>
+  <text x="885" y="465" fill="#A1A1AA" font-size="24" font-family="Arial">BPM</text>
+</svg>

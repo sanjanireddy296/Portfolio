@@ -1,0 +1,24 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="32" fill="url(#bg)"/>
+  <circle cx="400" cy="300" r="128" fill="url(#face)"/>
+  <rect x="210" y="430" width="380" height="210" rx="100" fill="#18181B"/>
+  <rect x="250" y="470" width="300" height="170" rx="85" fill="url(#shirt)"/>
+  <circle cx="355" cy="292" r="9" fill="#111827"/>
+  <circle cx="445" cy="292" r="9" fill="#111827"/>
+  <path d="M350 350C372 372 428 372 450 350" stroke="#111827" stroke-width="8" stroke-linecap="round"/>
+  <path d="M270 250C295 170 372 128 400 128C428 128 505 170 530 250" stroke="#0A0A0A" stroke-width="48" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="75" y1="49" x2="760" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A0A0A"/>
+      <stop offset="1" stop-color="#27272A"/>
+    </linearGradient>
+    <linearGradient id="face" x1="300" y1="172" x2="510" y2="395" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8D8C4"/>
+      <stop offset="1" stop-color="#E8B69E"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="250" y1="470" x2="570" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9333EA"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+</svg>

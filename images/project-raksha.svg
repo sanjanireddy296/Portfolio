@@ -1,0 +1,12 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="700" fill="#09090B"/>
+  <rect x="120" y="120" width="960" height="460" rx="24" fill="#18181B" stroke="#3F3F46"/>
+  <rect x="210" y="180" width="360" height="340" rx="24" fill="#0F172A"/>
+  <circle cx="390" cy="270" r="60" fill="#A855F7"/>
+  <path d="M390 225V315M345 270H435" stroke="#F5F3FF" stroke-width="14" stroke-linecap="round"/>
+  <rect x="610" y="180" width="380" height="340" rx="24" fill="#27272A"/>
+  <rect x="650" y="230" width="300" height="56" rx="10" fill="#3F3F46"/>
+  <rect x="650" y="310" width="300" height="56" rx="10" fill="#3F3F46"/>
+  <rect x="650" y="390" width="220" height="56" rx="10" fill="#EF4444"/>
+  <text x="715" y="428" fill="#FFF1F2" font-size="30" font-family="Arial">SOS</text>
+</svg>
